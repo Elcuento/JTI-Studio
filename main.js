@@ -34,7 +34,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) step();
 const I18N = {
   en: {}, // English text lives in the HTML
   es: {
-    nav_about:'Acerca de', nav_projects:'Proyectos',
+    nav_about:'Acerca de', nav_projects:'Proyectos', nav_contact:'Contacto',
+    contact_text:'¿Quieres trabajar con nosotros o simplemente saludar? Escríbenos:',
     tag:'La singularidad está cerca', btn:'Ver proyectos',
     about1:'Somos JTI, un pequeño estudio que hace software, juegos y otras cosas útiles. Nos gusta la tecnología que simplemente funciona, sin diez ajustes que descifrar primero.',
     about2:'Hacemos juegos y también herramientas para desarrolladores como nosotros. Lo que creamos para nuestros propios proyectos suele resultar útil para otros, así que lo compartimos.',
