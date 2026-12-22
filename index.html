@@ -3,41 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JTI</title>
-<meta name="description" content="JTI — software and games, grown like a tree.">
+<title>JTI Studio</title>
+<meta name="description" content="JTI Studio: where code meets fairytale worlds.">
 <link rel="icon" href="logo.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
-
 <header class="nav">
-  <a href="#top" class="brand"><img src="logo.jpg" alt="JTI" class="logo-sm"><span>JTI</span></a>
+  <a href="#top" class="brand"><img src="logo.jpg" alt="JTI" class="mark"><span>JTI Studio</span></a>
   <nav>
-    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#craft" data-i18n="nav_craft">Our Craft</a>
     <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#lore" data-i18n="nav_lore">Lore</a>
     <a href="#contact" data-i18n="nav_contact">Contact</a>
     <span class="lang"><button data-lang="en" class="on">EN</button><button data-lang="es">ES</button></span>
   </nav>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <img src="logo.jpg" alt="JTI logo — a tree made of circuit traces" class="logo-big">
-    <h1>JTI</h1>
-    <p class="tag" data-i18n="tag">The singularity is near</p>
-    <a href="#projects" class="btn" data-i18n="btn">View projects</a>
+<section class="hero" id="top">
+  <div class="side l" style="background-image:url(img/hero_l.jpg)"></div>
+  <div class="side r" style="background-image:url(img/hero_r.jpg)"></div>
+  <div class="hero-in">
+    <div class="emblem"><img src="logo.jpg" alt="JTI logo, a tree made of circuit traces"></div>
+    <h1>JTI Studio</h1>
+    <p class="sub" data-i18n="sub">Where Code Meets Fairytale Worlds</p>
+    <p class="sing" data-i18n="tag">The singularity is near</p>
+    <a href="#craft" class="gbtn" data-i18n="btn">Explore Our Craft</a>
+  </div>
+</section>
+
+<main class="paper">
+  <section id="craft">
+    <h2 data-i18n="craft_h">Our Craft</h2>
+    <p class="lead" data-i18n="craft_sub">Tools, worlds and magic forged for creators</p>
+    <div class="cards">
+      <article class="card"><img src="img/card1.jpg" alt=""><h3 data-i18n="c1_h">Game Worlds</h3><p data-i18n="c1_p">Vibrant, living realms filled with wonder, adventure and quirky tales.</p></article>
+      <article class="card"><img src="img/card2.jpg" alt=""><h3 data-i18n="c2_h">Developer Artifacts</h3><p data-i18n="c2_p">Robust systems, plugins and tools engineered to bring your vision to life.</p></article>
+      <article class="card"><img src="img/card3.jpg" alt=""><h3 data-i18n="c3_h">Living Architecture</h3><p data-i18n="c3_p">Dynamic world-building, procedural ecosystems and cozy rustic design.</p></article>
+    </div>
   </section>
 
-  <section id="about" class="block">
-    <h2><span class="idx">01</span> <span data-i18n="nav_about">About</span></h2>
-    <p data-i18n="about1">We are JTI, a small studio that makes software, games and other useful things. We like technology that just works, without ten settings to figure out first.</p>
-    <p data-i18n="about2">We build games, and also tools for developers like ourselves. What we make for our own projects often turns out useful to others, so we share it.</p>
-    <p data-i18n="about3">The tree of circuits in our logo is no accident: good code grows like a living thing, with roots and branches, and only gets stronger over time. And the singularity, as they say, is near. Better to meet it with good tools.</p>
-  </section>
-
-  <section id="projects" class="block">
-    <h2><span class="idx">02</span> <span data-i18n="nav_projects">Projects</span></h2>
+  <section id="projects">
+    <h2 data-i18n="nav_projects">Projects</h2>
+    <p class="lead" data-i18n="proj_sub">Our first artifact, ready for your quest</p>
     <article class="project">
       <img src="img/cover_1950x1300.png" alt="Relay Kit for Mirror" class="cover">
       <div class="pbody">
@@ -63,14 +71,28 @@
       </div>
     </article>
   </section>
-  <section id="contact" class="block">
-    <h2><span class="idx">03</span> <span data-i18n="nav_contact">Contact</span></h2>
-    <p data-i18n="contact_text">Want to work together or just say hi? Write to us:</p>
-    <p><a class="mail" href="mailto:contact.jti.studio@gmail.com">contact.jti.studio@gmail.com</a></p>
+
+  <section id="lore">
+    <div class="scroll">
+      <h2 data-i18n="lore_h">The JTI Philosophy</h2>
+      <p data-i18n="lore_p">We believe games should feel like a well-loved story: full of charm, unexpected wonders and clockwork magic. From the roots of deep technical code to the blooming branches of playful fantasy, we forge tools and worlds where every pixel has a soul.</p>
+      <p class="sig" data-i18n="lore_sig">The Guild of JTI</p>
+      <span class="seal" aria-hidden="true"></span>
+    </div>
   </section>
 </main>
 
-<footer>© <span id="y"></span> JTI</footer>
+<section class="post" id="contact">
+  <div class="side l" style="background-image:url(img/post_l.jpg)"></div>
+  <div class="side r" style="background-image:url(img/post_r.jpg)"></div>
+  <div class="post-in">
+    <h2 data-i18n="post_h">Send a Raven</h2>
+    <p data-i18n="post_p">Have a quest, a project, or want to collaborate? Write to the guild master.</p>
+    <a class="gbtn" href="mailto:contact.jti.studio@gmail.com" data-i18n="post_btn">Write to the Guild</a>
+    <p class="addr">contact.jti.studio@gmail.com</p>
+  </div>
+</section>
+<footer>© <span id="y"></span> JTI Studio · <span data-i18n="rights">All Rights Reserved</span></footer>
 <script src="main.js"></script>
 </body>
 </html>
