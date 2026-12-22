@@ -30,3 +30,15 @@ h2{font-size:1.8rem;color:var(--green);margin-bottom:20px;font-family:Consolas,m
 .link{color:var(--green);text-decoration:none;font-family:Consolas,monospace}
 .link:hover{text-decoration:underline}
 footer{text-align:center;padding:30px;color:var(--dim);font-family:Consolas,monospace;font-size:.85rem;border-top:1px solid var(--line)}
+.project{background:var(--panel);border:1px solid var(--line);padding:20px;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
+.cover{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.pbody{padding:18px 4px 6px}
+.pbody h3{display:flex;align-items:center;gap:12px;font-size:1.5rem}
+.picon{width:40px;height:40px;border-radius:8px}
+.ptag{color:var(--green)!important;font-family:Consolas,monospace;margin-bottom:10px}
+.pbody ul{margin:0 0 14px 20px;color:var(--text)}
+.pbody li{margin-bottom:6px}
+.note{color:var(--dim);font-size:.9rem}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:10px}
+.shots img{width:100%;border:1px solid var(--line);transition:.2s}
+.shots img:hover{border-color:var(--green);box-shadow:0 0 14px rgba(77,255,154,.3)}

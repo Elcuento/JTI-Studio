@@ -23,7 +23,7 @@
   <section class="hero">
     <img src="logo.jpg" alt="Логотип JTI — дерево из печатной платы" class="logo-big">
     <h1>JTI</h1>
-    <p class="tag">где схема прорастает как дерево</p>
+    <p class="tag">Сингулярность уже близко</p>
     <a href="#projects" class="btn">Смотреть проекты</a>
   </section>
 
@@ -35,23 +35,30 @@
 
   <section id="projects" class="block">
     <h2><span class="idx">02</span> Projects</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Проект 1</h3>
-        <p>Короткое описание проекта. Замените этот текст на свой.</p>
-        <a href="#" class="link">Открыть →</a>
-      </article>
-      <article class="card">
-        <h3>Проект 2</h3>
-        <p>Короткое описание проекта. Замените этот текст на свой.</p>
-        <a href="#" class="link">Открыть →</a>
-      </article>
-      <article class="card">
-        <h3>Проект 3</h3>
-        <p>Короткое описание проекта. Замените этот текст на свой.</p>
-        <a href="#" class="link">Открыть →</a>
-      </article>
-    </div>
+    <article class="project">
+      <img src="img/cover_1950x1300.png" alt="Relay Kit for Mirror" class="cover">
+      <div class="pbody">
+        <h3><img src="img/icon_160.png" alt="" class="picon"> Relay Kit for Mirror</h3>
+        <p class="ptag">Unity-плагин · мультиплеер</p>
+        <p>Кроссплатформенный мультиплеер для Mirror: игроки на PC, мобильных, в браузере (WebGL) и на консолях заходят в одну комнату Unity Relay по короткому коду. Без проброса портов, VPN и собственного сервера.</p>
+        <ul>
+          <li>Создание комнаты и вход по коду, список публичных комнат, быстрая игра, пароль.</li>
+          <li>Комната ожидания: готовность, старт матча, кик, чат, ссылки-приглашения.</li>
+          <li>Автопереподключение и проверка версии сборки.</li>
+          <li>Гибридный транспорт: LAN (KCP), Relay и Steam (экспериментально) в одном NetworkManager.</li>
+          <li>Сетевой HUD: пинг, джиттер, потери пакетов, трафик, FPS и график пинга.</li>
+          <li>Компенсация лагов: сервер «отматывает» игроков к тому, что видел стрелок.</li>
+          <li>Окно настройки ставит Mirror и нужные пакеты Unity. Есть демо-арена с танками.</li>
+        </ul>
+        <p class="note">Unity 2022.3 LTS и новее. Mirror не входит в комплект.</p>
+      </div>
+      <div class="shots">
+        <img src="img/1_menu.png" alt="Меню">
+        <img src="img/3_match_with_network_overlay.png" alt="Матч с сетевым оверлеем">
+        <img src="img/4_network_overview.png" alt="Обзор сети">
+        <img src="img/6_lag_compensation.png" alt="Компенсация лагов">
+      </div>
+    </article>
   </section>
 </main>
 
