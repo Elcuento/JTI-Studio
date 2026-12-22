@@ -14,8 +14,9 @@
 <header class="nav">
   <a href="#top" class="brand"><img src="logo.jpg" alt="JTI" class="logo-sm"><span>JTI</span></a>
   <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <span class="lang"><button data-lang="en" class="on">EN</button><button data-lang="es">ES</button></span>
   </nav>
 </header>
 
@@ -23,41 +24,41 @@
   <section class="hero">
     <img src="logo.jpg" alt="JTI logo — a tree made of circuit traces" class="logo-big">
     <h1>JTI</h1>
-    <p class="tag">The singularity is near</p>
-    <a href="#projects" class="btn">View projects</a>
+    <p class="tag" data-i18n="tag">The singularity is near</p>
+    <a href="#projects" class="btn" data-i18n="btn">View projects</a>
   </section>
 
   <section id="about" class="block">
-    <h2><span class="idx">01</span> About</h2>
-    <p>We are JTI, a small studio that makes software, games and other useful things. We like technology that just works, without ten settings to figure out first.</p>
-    <p>We build games, and also tools for developers like ourselves. What we make for our own projects often turns out useful to others, so we share it.</p>
-    <p>The tree of circuits in our logo is no accident: good code grows like a living thing, with roots and branches, and only gets stronger over time. And the singularity, as they say, is near. Better to meet it with good tools.</p>
+    <h2><span class="idx">01</span> <span data-i18n="nav_about">About</span></h2>
+    <p data-i18n="about1">We are JTI, a small studio that makes software, games and other useful things. We like technology that just works, without ten settings to figure out first.</p>
+    <p data-i18n="about2">We build games, and also tools for developers like ourselves. What we make for our own projects often turns out useful to others, so we share it.</p>
+    <p data-i18n="about3">The tree of circuits in our logo is no accident: good code grows like a living thing, with roots and branches, and only gets stronger over time. And the singularity, as they say, is near. Better to meet it with good tools.</p>
   </section>
 
   <section id="projects" class="block">
-    <h2><span class="idx">02</span> Projects</h2>
+    <h2><span class="idx">02</span> <span data-i18n="nav_projects">Projects</span></h2>
     <article class="project">
       <img src="img/cover_1950x1300.png" alt="Relay Kit for Mirror" class="cover">
       <div class="pbody">
         <h3><img src="img/icon_160.png" alt="" class="picon"> Relay Kit for Mirror</h3>
-        <p class="ptag">Unity plugin · multiplayer</p>
-        <p>Cross-platform multiplayer for Mirror: players on PC, mobile, in the browser (WebGL) and on consoles join the same Unity Relay room with a short code. No port forwarding, no VPN, no server of your own.</p>
+        <p class="ptag" data-i18n="ptag">Unity plugin · multiplayer</p>
+        <p data-i18n="pdesc">Cross-platform multiplayer for Mirror: players on PC, mobile, in the browser (WebGL) and on consoles join the same Unity Relay room with a short code. No port forwarding, no VPN, no server of your own.</p>
         <ul>
-          <li>Host and join by code, public room list, quick play, optional password.</li>
-          <li>Waiting room with ready flags, host start, kick, chat and invite links.</li>
-          <li>Auto-reconnect and a build version check.</li>
-          <li>Hybrid transport: LAN (KCP), Relay and Steam (experimental) in one NetworkManager.</li>
-          <li>Network HUD: ping, jitter, packet loss, traffic, FPS and a ping graph.</li>
-          <li>Lag compensation: the server rewinds players to what the shooter saw.</li>
-          <li>A setup window installs Mirror and the required Unity packages. Includes a tank arena demo.</li>
+          <li data-i18n="li1">Host and join by code, public room list, quick play, optional password.</li>
+          <li data-i18n="li2">Waiting room with ready flags, host start, kick, chat and invite links.</li>
+          <li data-i18n="li3">Auto-reconnect and a build version check.</li>
+          <li data-i18n="li4">Hybrid transport: LAN (KCP), Relay and Steam (experimental) in one NetworkManager.</li>
+          <li data-i18n="li5">Network HUD: ping, jitter, packet loss, traffic, FPS and a ping graph.</li>
+          <li data-i18n="li6">Lag compensation: the server rewinds players to what the shooter saw.</li>
+          <li data-i18n="li7">A setup window installs Mirror and the required Unity packages. Includes a tank arena demo.</li>
         </ul>
-        <p class="note">Unity 2022.3 LTS or newer. Mirror is not included.</p>
+        <p class="note" data-i18n="note">Unity 2022.3 LTS or newer. Mirror is not included.</p>
       </div>
       <div class="shots">
-        <img src="img/1_menu.png" alt="Menu">
-        <img src="img/3_match_with_network_overlay.png" alt="Match with network overlay">
-        <img src="img/4_network_overview.png" alt="Network overview">
-        <img src="img/6_lag_compensation.png" alt="Lag compensation">
+        <img src="img/1_menu.png" alt="Menu" data-i18n-alt="alt1">
+        <img src="img/3_match_with_network_overlay.png" alt="Match with network overlay" data-i18n-alt="alt2">
+        <img src="img/4_network_overview.png" alt="Network overview" data-i18n-alt="alt3">
+        <img src="img/6_lag_compensation.png" alt="Lag compensation" data-i18n-alt="alt4">
       </div>
     </article>
   </section>

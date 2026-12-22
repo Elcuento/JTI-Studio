@@ -42,3 +42,6 @@ footer{text-align:center;padding:30px;color:var(--dim);font-family:Consolas,mono
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:10px}
 .shots img{width:100%;border:1px solid var(--line);transition:.2s}
 .shots img:hover{border-color:var(--green);box-shadow:0 0 14px rgba(77,255,154,.3)}
+.lang{margin-left:22px;font-family:Consolas,monospace}
+.lang button{background:none;border:1px solid var(--line);color:var(--dim);padding:3px 9px;cursor:pointer;font:inherit}
+.lang button.on,.lang button:hover{color:var(--bg);background:var(--green);border-color:var(--green)}
