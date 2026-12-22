@@ -1,7 +1,7 @@
 document.getElementById('y').textContent = new Date().getFullYear();
 const ES = {
   nav_craft:'Nuestro oficio', nav_projects:'Proyectos', nav_lore:'Leyenda', nav_contact:'Contacto',
-  sub:'Donde el código se une a los mundos de cuento', tag:'La singularidad está cerca', btn:'Explora nuestro oficio',
+  sub:'Donde el código se une a los mundos de cuento', btn:'Explora nuestro oficio',
   craft_h:'Nuestro oficio', craft_sub:'Herramientas, mundos y magia forjados para creadores',
   c1_h:'Mundos de juego', c1_p:'Reinos vibrantes y vivos, llenos de asombro, aventura y historias curiosas.',
   c2_h:'Artefactos para devs', c2_p:'Sistemas robustos, plugins y herramientas pensados para dar vida a tu visión.',
