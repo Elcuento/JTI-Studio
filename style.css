@@ -1,0 +1,32 @@
+:root{
+  --bg:#07110c; --panel:#0c1a13; --line:#1d3a2b;
+  --green:#4dff9a; --lime:#b6ff5c; --text:#d6efe1; --dim:#7fa38f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.65;min-height:100vh}
+#bg{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+.nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:rgba(7,17,12,.85);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+.brand{display:flex;align-items:center;gap:10px;color:var(--green);text-decoration:none;font-weight:700;letter-spacing:.15em}
+.logo-sm{width:34px;height:34px;border-radius:50%;filter:invert(1);mix-blend-mode:screen}
+nav a{color:var(--text);text-decoration:none;margin-left:22px;font-family:Consolas,monospace;text-transform:uppercase;font-size:.9rem;letter-spacing:.1em;transition:color .2s}
+nav a:hover{color:var(--green)}
+main{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{text-align:center;padding:70px 0 50px}
+.logo-big{width:min(300px,70vw);border-radius:50%;filter:invert(1) drop-shadow(0 0 18px rgba(77,255,154,.55));mix-blend-mode:screen}
+h1{font-size:3.4rem;letter-spacing:.35em;color:var(--green);margin-top:10px;text-shadow:0 0 18px rgba(77,255,154,.5)}
+.tag{color:var(--dim);font-family:Consolas,monospace;margin:6px 0 26px}
+.btn{display:inline-block;padding:11px 26px;border:1px solid var(--green);color:var(--green);text-decoration:none;font-family:Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);transition:.2s}
+.btn:hover{background:var(--green);color:var(--bg)}
+.block{padding:50px 0}
+h2{font-size:1.8rem;color:var(--green);margin-bottom:20px;font-family:Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;border-bottom:1px solid var(--line);padding-bottom:10px}
+.idx{color:var(--lime);margin-right:10px;font-size:1rem}
+.block p{margin-bottom:14px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);padding:22px;position:relative;transition:.25s;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.card:hover{border-color:var(--green);box-shadow:0 0 20px rgba(77,255,154,.2);transform:translateY(-3px)}
+.card h3{color:var(--lime);margin-bottom:8px}
+.card p{color:var(--dim);margin-bottom:14px}
+.link{color:var(--green);text-decoration:none;font-family:Consolas,monospace}
+.link:hover{text-decoration:underline}
+footer{text-align:center;padding:30px;color:var(--dim);font-family:Consolas,monospace;font-size:.85rem;border-top:1px solid var(--line)}
