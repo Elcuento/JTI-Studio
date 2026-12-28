@@ -74,3 +74,15 @@ footer{text-align:center;padding:14px;background:linear-gradient(#3f2512,#2a180b
 .paper{border-top:0;padding-top:0}
 .paper{background:linear-gradient(var(--parch),var(--parch2) 700px)}
 @media(max-width:760px){.banner{-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}.hero-in{margin-top:-14px}.hero-in .sub{font-size:1.15rem}}
+
+.project+.project{margin-top:30px}
+
+/* title over the banner: real text, not part of the picture */
+.banner-wrap{position:relative}
+.title{position:absolute;left:0;right:0;top:33%;transform:translateY(-50%);display:flex;justify-content:center;align-items:center;gap:36px;padding:0 16px}
+.title .emblem{width:clamp(70px,15vw,200px);height:clamp(70px,15vw,200px);margin:0;flex:none;display:block;padding:6px}
+.title .emblem img{display:block;padding:0}
+.title .emblem{box-shadow:0 0 0 3px var(--gold),0 0 0 7px #000,0 0 0 9px var(--gold2),0 10px 26px rgba(0,0,0,.45)}
+.title h1{font-family:"Berkshire Swash",var(--serif);font-weight:400;font-size:clamp(2.2rem,7vw,6rem);line-height:1.05;margin:0;color:var(--gold2);letter-spacing:.01em;text-shadow:0 2px 0 #8a5a1e,0 4px 0 #5a381c,0 8px 18px rgba(0,0,0,.55)}
+.title .motto{font-family:var(--body);font-style:italic;font-size:clamp(1rem,2.4vw,1.9rem);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.6)}
+@media(max-width:760px){.title{gap:14px;top:38%}.title .emblem{box-shadow:0 0 0 2px var(--gold),0 6px 14px rgba(0,0,0,.45)}}

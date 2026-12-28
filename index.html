@@ -6,7 +6,9 @@
 <title>JTI Studio</title>
 <meta name="description" content="JTI Studio: where code meets fairytale worlds.">
 <link rel="icon" href="logo.jpg">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="nav">
@@ -21,8 +23,16 @@
 </header>
 
 <section class="hero" id="top">
-  <h1 class="sr">JTI Studio</h1>
-  <img src="img/banner-v2.jpg" alt="JTI Studio: a fairytale village with a path through green hills" class="banner">
+  <div class="banner-wrap">
+    <img src="img/banner-v3.jpg" alt="A fairytale village with a path through green hills" class="banner">
+    <div class="title">
+      <span class="emblem"><img src="logo.jpg" alt=""></span>
+      <div>
+        <h1>JTI Studio</h1>
+        <p class="motto" data-i18n="motto">Where the tale is born</p>
+      </div>
+    </div>
+  </div>
   <div class="hero-in">
     <p class="sub" data-i18n="sub">Where Code Meets Fairytale Worlds</p>
     <a href="#craft" class="gbtn" data-i18n="btn">Explore Our Craft</a>
@@ -34,15 +44,15 @@
     <h2 data-i18n="craft_h">Our Craft</h2>
     <p class="lead" data-i18n="craft_sub">Tools, worlds and magic forged for creators</p>
     <div class="cards">
-      <article class="card"><img src="img/card1.jpg" alt=""><h3 data-i18n="c1_h">Game Worlds</h3><p data-i18n="c1_p">Vibrant, living realms filled with wonder, adventure and quirky tales.</p></article>
-      <article class="card"><img src="img/card2.jpg" alt=""><h3 data-i18n="c2_h">Developer Artifacts</h3><p data-i18n="c2_p">Robust systems, plugins and tools engineered to bring your vision to life.</p></article>
-      <article class="card"><img src="img/card3.jpg" alt=""><h3 data-i18n="c3_h">Living Architecture</h3><p data-i18n="c3_p">Dynamic world-building, procedural ecosystems and cozy rustic design.</p></article>
+      <article class="card"><img src="img/card1-v2.jpg" alt=""><h3 data-i18n="c1_h">Game Worlds</h3><p data-i18n="c1_p">Vibrant, living realms filled with wonder, adventure and quirky tales.</p></article>
+      <article class="card"><img src="img/card2-v2.jpg" alt=""><h3 data-i18n="c2_h">Developer Artifacts</h3><p data-i18n="c2_p">Robust systems, plugins and tools engineered to bring your vision to life.</p></article>
+      <article class="card"><img src="img/card3-v2.jpg" alt=""><h3 data-i18n="c3_h">Living Architecture</h3><p data-i18n="c3_p">Dynamic world-building, procedural ecosystems and cozy rustic design.</p></article>
     </div>
   </section>
 
   <section id="projects">
     <h2 data-i18n="nav_projects">Projects</h2>
-    <p class="lead" data-i18n="proj_sub">Our first artifact, ready for your quest</p>
+    <p class="lead" data-i18n="proj_sub">Artifacts from our forge</p>
     <article class="project">
       <img src="img/cover_1950x1300.png" alt="Relay Kit for Mirror" class="cover">
       <div class="pbody">
@@ -67,6 +77,22 @@
         <img src="img/6_lag_compensation.png" alt="Lag compensation" data-i18n-alt="alt4">
       </div>
     </article>
+    <article class="project">
+      <img src="img/mindforge_cover.png" alt="Mindforge" class="cover">
+      <div class="pbody">
+        <h3><img src="img/mindforge_icon.png" alt="" class="picon"> Mindforge</h3>
+        <p class="ptag" data-i18n="mf_tag">Unity plugin · enemy AI · in development</p>
+        <p data-i18n="mf_desc">Tactical enemy AI for Unity: enemies that always have a plan. They flank, ambush, sneak up, surround you as a pack, shout for help and search for you when they lose sight.</p>
+        <ul>
+          <li data-i18n="mf_li1">Behaviour is assembled from modules and ability cards, from a clumsy novice to a boss that leads its shots.</li>
+          <li data-i18n="mf_li2">Squads give voice commands and overhear each other; companions follow, guard, heal and revive.</li>
+          <li data-i18n="mf_li3">Cover, sight and hearing, door breaching, jumping and climbing.</li>
+          <li data-i18n="mf_li4">Works with NavMesh, on a grid without it, in 3D and flat 2D.</li>
+          <li data-i18n="mf_li5">Demo scenes for single mechanics and for small games of different genres.</li>
+        </ul>
+        <p class="note" data-i18n="mf_note">Coming soon: not on sale yet. Built with Unity 2022.3.</p>
+      </div>
+    </article>
   </section>
 
   <section id="lore">
@@ -80,8 +106,8 @@
 </main>
 
 <section class="post" id="contact">
-  <div class="side l" style="background-image:url(img/post_l.jpg)"></div>
-  <div class="side r" style="background-image:url(img/post_r.jpg)"></div>
+  <div class="side l" style="background-image:url(img/post_l-v2.jpg)"></div>
+  <div class="side r" style="background-image:url(img/post_r-v2.jpg)"></div>
   <div class="post-in">
     <h2 data-i18n="post_h">Send a Raven</h2>
     <p data-i18n="post_p">Have a quest, a project, or want to collaborate? Write to the guild master.</p>
@@ -90,6 +116,6 @@
   </div>
 </section>
 <footer>© <span id="y"></span> JTI Studio · <span data-i18n="rights">All Rights Reserved</span></footer>
-<script src="main.js?v=4"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>
