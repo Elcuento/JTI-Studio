@@ -86,3 +86,20 @@ footer{text-align:center;padding:14px;background:linear-gradient(#3f2512,#2a180b
 .title h1{font-family:"Merriweather",var(--serif);font-weight:700;font-size:clamp(2.2rem,7vw,6rem);line-height:1.05;margin:0;color:var(--gold2);letter-spacing:.01em;text-shadow:0 2px 0 #8a5a1e,0 4px 0 #5a381c,0 8px 18px rgba(0,0,0,.55)}
 .title .motto{font-family:var(--body);font-style:italic;font-size:clamp(1rem,2.4vw,1.9rem);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.6)}
 @media(max-width:760px){.title{gap:14px;top:38%}.title .emblem{box-shadow:0 0 0 2px var(--gold),0 6px 14px rgba(0,0,0,.45)}}
+
+/* night meadow theme */
+body{background:#140f28}
+.nav{background:linear-gradient(#2a2150,#171131)}
+.hero,.paper{background:#171131}
+.paper{border-bottom-color:var(--gold)}
+.banner{max-height:760px;object-position:center 35%}
+.title{flex-direction:column;gap:14px;top:39%;text-align:center}
+.title .emblem{width:clamp(56px,9vw,120px);height:clamp(56px,9vw,120px)}
+.title h1{font-size:clamp(2.2rem,6.4vw,5.6rem);text-shadow:0 2px 0 #8a5a1e,0 4px 0 #3a2410,0 0 24px rgba(15,8,30,.9),0 8px 18px rgba(0,0,0,.7)}
+.title .motto{text-shadow:0 1px 3px #000,0 0 12px #000,0 0 22px rgba(0,0,0,.8)}
+.hero-in .sub{color:var(--gold2);text-shadow:0 2px 6px rgba(0,0,0,.8)}
+.paper h2,.paper .lead{color:var(--gold2)}
+.paper .scroll h2{color:var(--brown)}
+.paper{background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff8,transparent),radial-gradient(1px 1px at 140px 90px,#fff6,transparent),radial-gradient(1px 1px at 80px 160px,#f3d27a88,transparent),linear-gradient(#171131,#2a2150);background-size:220px 220px,260px 260px,300px 300px,100% 100%}
+footer{background:linear-gradient(#171131,#0c0919)}
+@media(max-width:760px){.banner{height:460px;object-fit:cover;object-position:center}.title{gap:8px;top:36%}.hero-in{margin-top:-60px}}
