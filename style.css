@@ -103,3 +103,4 @@ body{background:#140f28}
 .paper{background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff8,transparent),radial-gradient(1px 1px at 140px 90px,#fff6,transparent),radial-gradient(1px 1px at 80px 160px,#f3d27a88,transparent),linear-gradient(#171131,#2a2150);background-size:220px 220px,260px 260px,300px 300px,100% 100%}
 footer{background:linear-gradient(#171131,#0c0919)}
 @media(max-width:760px){.banner{height:460px;object-fit:cover;object-position:center}.title{gap:8px;top:36%}.hero-in{margin-top:-60px}}
+@media(max-width:760px){.banner{object-position:66% center}}
