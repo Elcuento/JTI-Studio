@@ -4,7 +4,7 @@ Static site on GitHub Pages (https://elcuento.github.io/JTI-Studio/), no build s
 
 - `index.html` (English text), `main.js` (Spanish strings in `ES`, keyed by `data-i18n`), `style.css`.
 - Every visible text needs a `data-i18n` key and its Spanish string. Text is never baked into pictures
-  (the hero title is HTML over `img/banner-night.jpg`).
+  (the hero title is HTML over `img/banner-night-2x.jpg`).
 - A product is one `<article class="project">` in `#projects`: cover 1950x1300 (3:2), icon, tag, description, list, note.
   Do not invent prices, store links or features.
 - Products: Relay Kit for Mirror; Mindforge (enemy AI plugin for Unity, marked "coming soon", not on sale).
